@@ -1,0 +1,26 @@
+# Python virtual environment
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+
+# Sensitive log files
+logs/*.log
+
+# Generated reports
+reports/*.txt
+
+# Environment variables and secrets
+.env
+*.key
+*.pem
+
+# Operating system files
+.DS_Store
